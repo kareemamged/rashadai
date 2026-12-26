@@ -2,11 +2,13 @@
 
 A health assistant in Arabic and English. You write what you feel, or add a photo, and it answers with general information and tells you when a doctor should see it. It was my graduation project for the React Frontend track of the Digital Egypt Pioneers Program (DEPI), sponsored by Egypt's Ministry of Communications and Information Technology, in May 2025.
 
-![A sample chat in Rashad AI, in English](images/chat.webp)
+**[Open the demo](https://rashadai.vercel.app/)**. It needs no account, and one button takes you to the admin panel.
+
+![A sample chat in the Rashad AI demo, in English](images/chat.webp)
 
 It gives general information only. It is not a medical device, and it does not replace a doctor.
 
-This page is for someone who wants to see how I work: what I used, why I chose it, and how the parts fit together. Sign-up is off at the moment, so the pictures are the real screens running on my computer, with sample names and a sample answer.
+This page is for someone who wants to see how I work: what I used, why I chose it, and how the parts fit together. The demo is the same app with made-up data that stays in your browser. No AI runs behind it: four questions have answers I prepared in advance, and any other question gets a reply that says so. In the original, Google Gemini answers and Supabase keeps the data.
 
 ## What people do on it
 
